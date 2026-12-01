@@ -26,10 +26,25 @@ I am preparing for graduate research at the intersection of **clinical medical p
 
 ## Research experience
 
-### Research Assistant | Square Hospitals Ltd. & Ahsania Mission Cancer and General Hospital
-**Jan 2025 – Apr 2026 · Dhaka, Bangladesh**
+### Residency Trainee, Department of Radiotherapy | Ahsania Mission Cancer & General Hospital (AMCGH)
+**Oct 2024 – Present · Part-time · Dhaka, Bangladesh**
 
-- Conducted a lung-cancer analytical study using clinical imaging data from two major oncology centres.
+*Supervisor: Prof. Dr. Md. Jahangir Alam, Chief Medical Physicist and Head of the Department of Radiotherapy*
+
+- Observed radiotherapy workflows and quality-assurance procedures, assisted the radiotherapy team, and received training in the Elekta Monaco treatment-planning system from medical physicists.
+- Conducted undergraduate thesis research on lung-cancer medical imaging, collecting and analyzing DICOM data and histopathology reports; exported research files after the physics team reviewed relevant dose data.
+
+### Research Assistant | Square Hospitals Ltd.
+**Jan 2025 – Apr 2026 · Part-time · Dhaka, Bangladesh**
+
+*Supervisor: Dr. Md. Anwarul Islam, Medical Physicist*
+
+- Reviewed patient files, segmentation, contours, regions of interest, and organs at risk in the Varian Eclipse treatment-planning system under medical-physicist supervision.
+- Assisted with dose-data checks and exported DICOM files for undergraduate thesis research after review by the physics team.
+
+### Cross-institutional undergraduate thesis research
+
+- Conducted a lung-cancer analytical study using clinical imaging data from both oncology centres.
 - Developed a forensic DICOM-processing pipeline that recovered **92.5% of corrupted local cases**.
 - Extracted **107 radiomic and dosiomic features across 597 patients from three institutions**.
 - Quantified cross-population generalizability and investigated underrepresentation of South Asian cohorts in radiomics and dosiomics validation.
