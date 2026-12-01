@@ -26,15 +26,16 @@ I am preparing for graduate research at the intersection of **clinical medical p
 
 ## Research experience
 
-### Residency Trainee, Department of Radiotherapy | Ahsania Mission Cancer & General Hospital (AMCGH)
+### Clinical Trainee & Research Assistant, Department of Radiotherapy | Ahsania Mission Cancer & General Hospital (AMCGH)
 **Oct 2024 – Present · Part-time · Dhaka, Bangladesh**
 
 *Supervisor: Prof. Dr. Md. Jahangir Alam, Chief Medical Physicist and Head of the Department of Radiotherapy*
 
-- Observed radiotherapy workflows and quality-assurance procedures, assisted the radiotherapy team, and received training in the Elekta Monaco treatment-planning system from medical physicists.
+- Observed radiotherapy workflows and quality-assurance procedures, assisted the radiotherapy team, and received supervised training in the Elekta Monaco treatment-planning system.
+- Contributed to departmental research on patient-specific IMRT quality assurance in head and neck cancer, accepted for presentation at IUPESM 2025.
 - Conducted undergraduate thesis research on lung-cancer medical imaging, collecting and analyzing DICOM data and histopathology reports; exported research files after the physics team reviewed relevant dose data.
 
-### Research Assistant | Square Hospitals Ltd.
+### Research Assistant | Square Cancer Centre, Square Hospitals Ltd.
 **Jan 2025 – Apr 2026 · Part-time · Dhaka, Bangladesh**
 
 *Supervisor: Dr. Md. Anwarul Islam, Medical Physicist*
@@ -55,9 +56,8 @@ I am preparing for graduate research at the intersection of **clinical medical p
 ### Research Intern | Center for Bio-Health Research Bangladesh
 **Oct 2025 – Apr 2026 · Competitively selected · Remote**
 
-- Conducted a systematic review of **ANKRD22 across 15+ cancer types**, cross-verifying 32 primary studies against PubMed and DOI records.
-- Mapped three oncogenic axes: NuSAP1/Wnt, E2F1, and glycolytic reprogramming, including the gene’s protective role in immune cells.
-- Identified the absence of a TCGA-wide pan-cancer analysis as a central research gap and designed a follow-up workflow covering expression, survival, immune infiltration, methylation, and pathway enrichment.
+- Synthesized **32 primary studies across 15+ cancer types** to map ANKRD22-associated signaling axes (NuSAP1/Wnt, E2F1, and glycolytic reprogramming) and immune-cell protective mechanisms.
+- Designed a structured TCGA pan-cancer analysis workflow spanning differential expression, survival modeling, immune infiltration, methylation, and pathway enrichment.
 
 ## Publications and scholarly work
 
@@ -74,16 +74,21 @@ I am preparing for graduate research at the intersection of **clinical medical p
 
 **Shuvo, M. S. H., Sayed, H. I., Islam, M. A., & Alam, M. J. (2026).** *Cross-Population Generalizability of Lung Cancer Radiomics and Dosiomics: Implications for AI Deployment in a South Asian Cohort.* **Preprint**, Zenodo. [https://doi.org/10.5281/zenodo.20927951](https://doi.org/10.5281/zenodo.20927951)  
 **Status:** Preprint available; journal manuscript in preparation for submission to a leading peer-reviewed journal.
-### Peer-reviewed and accepted presentations
 
-- **Enhanced Patient-Specific QA Protocol for IMRT in Head and Neck Cancer:** multidetector analysis with risk-based assessment. *IUPESM World Congress 2025*, Adelaide, Paper ID 168; also accepted at ICMPROI 2025, Dhaka.
+### Indexed conference abstract
+
+**Shuvo, M. S. H., Rifat, I. A., Supti, S. I., & Rahman, M. M. (2024).** The Rise of Medical Physics in Bangladesh: An Evolving Field with a Promising Outlook. *Physica Medica, 125* (Suppl. 1), 104152. Elsevier. Presented at the 5th European Congress of Medical Physics, Munich (ePoster ID 771).
+
+### Conference presentations
+
+- **Enhanced Patient-Specific Quality Assurance Protocol for IMRT in Head and Neck Cancer: A Comprehensive Multi-Detector Analysis with Risk-Based Assessment.** Poster, 4th ICMPROI 2025, Dhaka — **1st Place & Best Poster Presentation Award**; accepted for poster presentation at the IUPESM World Congress 2025, Adelaide (Paper ID 168).
 - **Dosimetric Comparison of Free Breathing VMAT and DIBH 3DCRT for Left-Side Breast Cancer.** Poster, Research Fair 2024, Bose Centre for Advanced Study, University of Dhaka.
-- **Medical and Environmental Solid Waste Management: A Biotechnical Solution Aligned with UN SDGs.** Best Poster Award, 4th ICMPROI 2025; also presented at Chemovate and the MPBME Poster Competition.
+- **Medical and Environmental Solid Waste Management: A Biotechnical Solution Aligned with UN SDGs.** Poster, 4th ICMPROI 2025, Dhaka; also presented at BUET ACS Chemovate 2024.
 - **Aspects of Medical Physics in Bangladesh: A Growing Field with a Bright Future.** Oral presentation, 11th Annual BMPS Conference 2023; ePoster accepted at ECMP 2024, Munich, ID 771.
 
 ## International academic training
 
-- **ICTP Advanced School in Applied Machine Learning: Uncertainty and Robustness of Deep Learning Models for Science (SMR 4228)** — ICTP, Trieste, Italy · 23–31 July 2026. Uncertainty quantification, Bayesian deep learning, simulation-based inference, robust foundation models, explainable AI, and trustworthy AI.
+- **ICTP Advanced School in Applied Machine Learning: Uncertainty and Robustness of Deep Learning Models for Science (SMR 4228)** — ICTP, Trieste, Italy · Remote · 23–31 July 2026. Uncertainty quantification, Bayesian deep learning, simulation-based inference, robust foundation models, explainable AI, and trustworthy AI.
 - **Summer Course in Medical Physics 2025** — Diponegoro University, Semarang, Indonesia · 12–21 August 2025 · 1,400 minutes · Certificate No. 81/UN7.F8/HK/VIII/2025. CT physics, DICOM/PACS, IndoQCT, computational phantoms, MTF/TTF, NPS, low-contrast detectability, and noise reduction.
 - **2D to 3D External Beam Radiation Therapy (EBRT)** — Rayos Contra Cancer, USA · September 2024–April 2025 · 18 didactic hours. Acceptance, commissioning, CT simulation, 3D-CRT planning, treatment delivery, portal-image review, documentation, workflow, and QA.
 - **Supervised Research Internship Program (FRONTIER-02)** — Center for Bio-Health Research Bangladesh · Oct 2025–Apr 2026 · 70+ hours. Research methodology, conference-paper development, and scholarly communication.
@@ -101,7 +106,7 @@ I am preparing for graduate research at the intersection of **clinical medical p
 
 - **AMSTRO 2026 Global Oncology Conference** — Dubai, UAE · Virtual attendee · 15 CPD credits · Dubai Health Authority accreditation `DHA/MTS/ACC/26-0939/A`.
 - **IUPESM World Congress 2025** — Adelaide, Australia · Published Springer proceeding.
-- **4th ICMPROI 2025** — Dhaka · Best Poster Presentation Award.
+- **4th ICMPROI 2025** — Dhaka · 1st Place & Best Poster Presentation Award for the IMRT patient-specific QA poster.
 - **5th European Congress of Medical Physics 2024** — Munich, Germany · ePoster accepted, ID 771.
 - **International Conference on Physics 2024** — Dhaka · Abstract accepted.
 - **11th Annual BMPS Conference 2023** — Bangladesh · Oral presentation.
@@ -138,6 +143,14 @@ An open research codebase for auditing the transportability of lung-cancer radio
   <a href="https://github.com/iamSHShUvo/LUNG-RP-XAI"><img src="https://img.shields.io/github/last-commit/iamSHShUvo/LUNG-RP-XAI?style=flat-square&label=last%20commit" alt="LUNG-RP-XAI last commit"></a>
   <a href="https://github.com/iamSHShUvo/LUNG-RP-XAI"><img src="https://img.shields.io/github/license/iamSHShUvo/LUNG-RP-XAI?style=flat-square&label=license" alt="LUNG-RP-XAI license"></a>
 </p>
+
+### [Domain Shift Audit](https://github.com/iamSHShUvo/domain-shift-audit)
+
+A containerized service for auditing statistical domain shift between hospital feature cohorts using Mann–Whitney U tests, false-discovery-rate correction, and automated transportability assessments.
+
+### Low-Cost Surface EMG Biofeedback Device for Motor Rehabilitation
+
+An accessible sEMG prototype for post-surgical sciatica rehabilitation, with real-time Arduino/Embedded C data acquisition and Python signal filtering to isolate voluntary muscle activity.
 
 ## GitHub activity
 
